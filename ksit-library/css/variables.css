@@ -1,0 +1,125 @@
+/* ═══════════════════════════════════════════
+   KSIT Library Portal — Design Tokens
+   Premium Digital Product / Quiet Luxury
+   ═══════════════════════════════════════════ */
+
+:root {
+  /* ── Brand Colors ─────────────────────────── */
+  --clr-charcoal:     #1C1C1E;
+  --clr-charcoal-light:#2C2C2E;
+  --clr-ivory:        #FDFCF8;
+  --clr-ivory-dark:   #F4F3F0;
+  --clr-navy:         #1A2B4C;
+  --clr-navy-light:   #2E4268;
+  --clr-grey-light:   #E5E5EA;
+  --clr-grey-mid:     #D1D1D6;
+  --clr-grey-dark:    #8E8E93;
+  --clr-sandstone:    #D4C9B6;
+  --clr-brass:        #C5A880;
+  --clr-olive:        #8A9A86;
+
+  /* ── Surfaces (Light Mode) ────────────────── */
+  --bg-primary:     var(--clr-ivory);
+  --bg-secondary:   #FFFFFF;
+  --bg-tertiary:    var(--clr-ivory-dark);
+  --bg-card:        #FFFFFF;
+  --bg-glass:       rgba(253, 252, 248, 0.85);
+  --bg-nav:         rgba(253, 252, 248, 0.85);
+  --bg-overlay:     rgba(28, 28, 30, 0.4);
+
+  /* ── Text ─────────────────────────────────── */
+  --text-primary:   var(--clr-charcoal);
+  --text-secondary: var(--clr-grey-dark);
+  --text-muted:     #AEAED2; /* Replaced by grey for muted */
+  --text-inverse:   var(--clr-ivory);
+  --text-accent:    var(--clr-navy);
+
+  /* ── Borders ──────────────────────────────── */
+  --border-light:   var(--clr-grey-light);
+  --border-medium:  var(--clr-grey-mid);
+  --border-dark:    var(--clr-charcoal);
+
+  /* ── Shadows ──────────────────────────────── */
+  --shadow-sm:      0 4px 12px rgba(0, 0, 0, 0.02);
+  --shadow-md:      0 12px 32px rgba(0, 0, 0, 0.04);
+  --shadow-lg:      0 24px 64px rgba(0, 0, 0, 0.06);
+  --shadow-card:    0 8px 24px rgba(0, 0, 0, 0.03);
+
+  /* ── Spacing ──────────────────────────────── */
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-8:   32px;
+  --space-10:  40px;
+  --space-12:  48px;
+  --space-16:  64px;
+  --space-20:  80px;
+  --space-24:  96px;
+  --space-32:  128px;
+
+  /* ── Border Radius ────────────────────────── */
+  --radius-sm:   2px;
+  --radius-md:   4px;
+  --radius-lg:   8px;
+  --radius-xl:   12px;
+  --radius-full: 9999px;
+
+  /* ── Typography ───────────────────────────── */
+  --font-sans:  'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  --text-xs:    0.75rem;
+  --text-sm:    0.875rem;
+  --text-base:  1rem;
+  --text-lg:    1.125rem;
+  --text-xl:    1.25rem;
+  --text-2xl:   1.5rem;
+  --text-3xl:   2rem;
+  --text-4xl:   2.5rem;
+  --text-5xl:   3.5rem;
+  --text-6xl:   4.5rem;
+  --text-7xl:   5.5rem;
+
+  /* ── Transitions ──────────────────────────── */
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out:    cubic-bezier(0, 0, 0.2, 1);
+  --dur-fast:    150ms;
+  --dur-base:    300ms;
+  --dur-slow:    500ms;
+
+  /* ── Nav ──────────────────────────────────── */
+  --nav-height: 80px;
+
+  /* ── Backdrop Blur ────────────────────────── */
+  --blur-md:    blur(12px);
+  --blur-lg:    blur(24px);
+}
+
+/* ═══════════════════════════════════════════
+   DARK MODE (Refined Monochrome)
+   ═══════════════════════════════════════════ */
+[data-theme="dark"] {
+  --bg-primary:     #0D1117; /* Very deep midnight graphite */
+  --bg-secondary:   #12161E; /* Deep navy/graphite */
+  --bg-tertiary:    #1A202C; /* Charcoal navy */
+  --bg-card:        #12161E;
+  --bg-glass:       rgba(13, 17, 23, 0.85);
+  --bg-nav:         rgba(13, 17, 23, 0.85);
+
+  --text-primary:   #F4F3F0; /* Warm Ivory */
+  --text-secondary: #9FA6B2; /* Muted stone */
+  --text-muted:     #6E7681;
+  --text-accent:    var(--clr-brass);
+
+  --border-light:   rgba(244, 243, 240, 0.06);
+  --border-medium:  rgba(244, 243, 240, 0.12);
+  --border-dark:    rgba(244, 243, 240, 0.25);
+
+  --shadow-sm:      0 4px 12px rgba(0,0,0,0.4);
+  --shadow-md:      0 12px 32px rgba(0,0,0,0.6);
+  --shadow-lg:      0 24px 64px rgba(0,0,0,0.8);
+  --shadow-card:    0 8px 24px rgba(0,0,0,0.5);
+}
